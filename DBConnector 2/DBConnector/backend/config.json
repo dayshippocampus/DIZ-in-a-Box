@@ -1,0 +1,11 @@
+{
+  "settings": {
+    "name" : "DBConnector",
+    "version" : "1.1",
+    "type" : "tool",
+    "description" : "This tool allows for connections to external data sources to be made.",
+    "entry_route" : "/tools/dbconnector/index",
+    "color" : "#0DA157",
+    "icon" : "mdi-power-plug"
+  }
+}

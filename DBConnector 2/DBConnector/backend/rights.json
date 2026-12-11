@@ -1,0 +1,17 @@
+{
+  "rights":
+  [
+    {
+      "name":"Manage a database connection",
+      "slug":"connection.manage",
+      "description":"Allows a user to manage an existing database connection. This includes editing credentials and deleting them.",
+      "type":"module"
+    },
+    {
+      "name":"Query a connected database",
+      "slug":"connection.query",
+      "description":"Allows a user to query a connected database.",
+      "type":"module"
+    }
+  ]
+}
